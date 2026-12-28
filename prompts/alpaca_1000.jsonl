@@ -1,0 +1,1000 @@
+{"id": 12, "prompt": "Generate a list of ten items a person might need for a camping trip", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 204, "prompt": "Write a short story about a day in the life of a software engineer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 241, "prompt": "Construct a sentence using the phrase \"every day\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 314, "prompt": "What is an AI algorithm?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 339, "prompt": "Train a logistic regression model with credit data.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 342, "prompt": "Generate a function for calculating the mean of a list.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 392, "prompt": "Come up with a social media campaign slogan.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 462, "prompt": "Create a pop quiz about clouds.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 463, "prompt": "Explain why trade protectionism can hurt the economy of a country.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 476, "prompt": "Generate a list of five elements for a grocery shopping list", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 553, "prompt": "What is the history of the Tour de France?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 694, "prompt": "Translate the phrase \"I love you\" into Spanish.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 798, "prompt": "List the names of four social media platforms.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 816, "prompt": "Write a short story about a visit to a museum.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 839, "prompt": "Generate a headline for a news article about the rising cost of healthcare.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 888, "prompt": "Create a headline for an article about the top 5 trends in digital marketing", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 911, "prompt": "Generate a creative activity for a child to do during their summer vacation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 927, "prompt": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 981, "prompt": "What is the difference between a porcupine and a hedgehog?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1183, "prompt": "Analyze the environmental impact of plastic bags.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1302, "prompt": "Write an article about climate change.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1359, "prompt": "Outline the pros and cons of technology-driven healthcare.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1395, "prompt": "Describe the role of an AI researcher.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1495, "prompt": "Generate a list of 5 activities to do outdoors on a rainy day.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1558, "prompt": "Describe the difference between the terms variance and standard deviation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1573, "prompt": "Create a plan for using one hour productively.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1640, "prompt": "Write a blog post about the advantage of coffee.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1645, "prompt": "Create a cascading stylesheet for a website.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1872, "prompt": "Create a social media post about saving energy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1887, "prompt": "Identify the part of speech of each word in the sentence: \"The robot painted the house.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 1981, "prompt": "Name five common methods of data analysis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2030, "prompt": "Generate a list of 10 marketing tips for a new e-commerce store.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2148, "prompt": "Provide a list of five animals that are classified as primates.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2157, "prompt": "Generate a title for an article about why children should learn meditation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2182, "prompt": "Generate a hilarious pun from the word \"cat\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2227, "prompt": "Generate 10 common English idioms related to anger.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2245, "prompt": "Generate a list of famous singers", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2266, "prompt": "Name an example of a situation where an AI system made a biased decision", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2295, "prompt": "Identify the three most popular beach activities.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2302, "prompt": "Create a ten-word poem about joy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2519, "prompt": "Compile a list of 5 reputable websites to learn programming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2547, "prompt": "Describe a job you might want to have in the future.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2557, "prompt": "Generate  a description of a strange, dramatic landscape.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2620, "prompt": "List three facts about the element Sodium.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2719, "prompt": "Create a fantasy creature with 3 unique features.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2806, "prompt": "How many countries are members of the United Nations?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2853, "prompt": "You have been assigned to create a commercial for a new restaurant. What are some key elements the commercial should include?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2945, "prompt": "Come up with three product features that a digital assistant should have.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 2955, "prompt": "Describe the roles of the main characters in the play Romeo and Juliet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3044, "prompt": "Tell me an interesting history fact about USA presidents", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3168, "prompt": "Explain why the symbol $ is used in most programming languages.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3187, "prompt": "Write short description about game of chess", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3215, "prompt": "Create an introduction for a website on learning English.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3306, "prompt": "Create a positive affirmation to motivate someone to work hard.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3398, "prompt": "Construct a proverb that encapsulates the concept of freedom.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3452, "prompt": "Create a question to assess someone's personality.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3464, "prompt": "Identify the three most common symptoms of asthma.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3512, "prompt": "Name five types of drinks.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3574, "prompt": "Write about the importance of teamwork.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3587, "prompt": "Explain the purpose of the following device: an astrolabe.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3613, "prompt": "Write a detailed definition of “Internet of Things (IoT)”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3625, "prompt": "How is social media affecting communication?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3821, "prompt": "List all of Bill Gates's investments", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3915, "prompt": "What is a mobile-first strategy and how can it be beneficial for businesses?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3935, "prompt": "Subtract \"83\" from \"140\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3977, "prompt": "Summarize the article \"Google News: Making headlines in the age of AI\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3986, "prompt": "Generate a poem about the joys of nature.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 3998, "prompt": "Explain the concepet of a “worst case scenario”.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4013, "prompt": "Create an analogy to describe a neural network.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4016, "prompt": "Describe AI in one sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4151, "prompt": "Create a family budget for $5000/month.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4274, "prompt": "Create a new setting for a story.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4301, "prompt": "Explain the significance of the Battle of Tsushima in the Russo-Japanese war.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4358, "prompt": "Insert the correct article before the word \"children\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4423, "prompt": "Generate a plausible subtitle for the movie \"The Godfather\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4441, "prompt": "Describe any two benefits of utilizing AI in the legal field.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4462, "prompt": "Write a story that features a character named \"Jenna\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4502, "prompt": "Give me an example of a device that uses electricity.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4553, "prompt": "Explain how to differentiate between a butterfly and a moth.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4583, "prompt": "Name 3 software applications relevant to the healthcare industry", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4614, "prompt": "List some common kitchen tools.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4623, "prompt": "Give an example of an allusion in a sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4669, "prompt": "Compare and contrast the roles of an educator and a politician.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4736, "prompt": "Generate a number between 0 and 10 using randomly selected values.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4744, "prompt": "What is the leading cause of death for children under the age of 5?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4825, "prompt": "Create a plan for upholding a successful daily routine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4912, "prompt": "Identify the type of the sentence \"She went to the cashier\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 4989, "prompt": "Generate a list of tips for a healthy lifestyle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5008, "prompt": "Explain the difference between gradient descent and a genetic algorithms.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5082, "prompt": "Find the fourth root of the number 256.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5128, "prompt": "How does the human nervous system function?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5146, "prompt": "Come up with a sentence introducing this topic: Cybersecurity", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5202, "prompt": "How could you establish a productive working environment for remote teams?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5612, "prompt": "How many pins are there on a Playstation 2 controller?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5673, "prompt": "Provide an example of an artificial intelligence (AI) application currently in use.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5814, "prompt": "List the colors in the rainbow.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5870, "prompt": "Write a brief description of how an airport security system works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5876, "prompt": "What is the verb of \"to look\"?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 5951, "prompt": "Name two famous musicians", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6082, "prompt": "Output the biggest animal on land", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6083, "prompt": "What food is New York famous for?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6216, "prompt": "Make a car analogy for the term \"transaction\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6222, "prompt": "Give me an example of a solution for addressing global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6304, "prompt": "Generate a list of five different activities that can help reduce plastic waste.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6395, "prompt": "Generate a set of random numbers", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6408, "prompt": "How do computers perform arithmetic operations?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6425, "prompt": "Generate a list of all the technologies needed to build an e-commerce website.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6462, "prompt": "Describe a significant event in British History and explain its importance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6483, "prompt": "Provide the Java code to sum up two numbers", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6645, "prompt": "Explain the main differences between an AI model and a Machine Learning Model.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6648, "prompt": "Construct a haiku about summer", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6657, "prompt": "Create a pair of short English sentences that contain four word pairs that have similar unknown meanings.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 6804, "prompt": "Provide a meaning of the term \"Machine Learning\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7023, "prompt": "Suggest a strategy for solving this Rubik's cube puzzle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7074, "prompt": "Produce a definition for the idiom \"a stones throw away\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7087, "prompt": "Suggest two good dishes for a vegetarian party.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7100, "prompt": "Briefly explain what is quantum computing", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7144, "prompt": "Come up with a poem about urban lifestyle", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7146, "prompt": "Suggest a nutritious snack for kids.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7300, "prompt": "Imagine you are talking to a child, explain the concept of DNA.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7531, "prompt": "How can the world reduce its carbon emissions?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7534, "prompt": "Tell me how to make a small fire.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7545, "prompt": "What is the most popular sport in the US?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7648, "prompt": "What are the five stages of the SDLC?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7675, "prompt": "What is the average salary of a software engineer in London?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7752, "prompt": "Identify a technology related to artificial intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7816, "prompt": "Generate a list of 5 of the most important components of an essay.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7856, "prompt": "Explain to me how a rainforest works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7939, "prompt": "Calculate the perimeter of a triangle with sides A = 10 cm, B = 12 cm and C = 8 cm.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 7992, "prompt": "Explain why the Internet is an important tool for learning.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8005, "prompt": "Determine whether the following statement is true or false: \"Light travels faster than sound.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8076, "prompt": "Generate a question about the immune system", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8174, "prompt": "Generate a machine learning algorithm to predict the stock market's future performance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8202, "prompt": "Generate a web page that displays a chart containing the population growth rate in different countries.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8351, "prompt": "Describe what the coffee machine should do when the user presses the 'Brew' button.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8357, "prompt": "Describe your ideal vacation destination in four sentences.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8383, "prompt": "Generate a few conversation prompts for two people talking about a shared hobby.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8399, "prompt": "Make a list of words related to the word \"summer\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8461, "prompt": "Create a metaphor to describe the process of finding the right career.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8559, "prompt": "Create a list of 4 tips to become a better public speaker.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8608, "prompt": "Generate a story about an unexpected meeting between two childhood friends who were apart for many years.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8690, "prompt": "Suggest a location to visit in the United States.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8889, "prompt": "Generate three adjectives to describe how a computer feels.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8972, "prompt": "Think of an example of a moral dilemma and explain why it is difficult to make a decision.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 8986, "prompt": "Generate a haiku about winter.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9072, "prompt": "Identify an example of a machine learning algorithm.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9145, "prompt": "Convert the number 12.5 from scientific notation to decimal notation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9206, "prompt": "Write a short story based on the following prompt: The spacecraft was empty, but something was left behind.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9273, "prompt": "Generate a list of characteristics of a computer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9281, "prompt": "Generate a list of 5 books that discuss the theme of resilience", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9295, "prompt": "Predict what effects the COVID-19 pandemic may have on the future of work.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9387, "prompt": "Create a script to calculate the simple interest on a loan of $10000.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9392, "prompt": "Name the seven seas of the world", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9436, "prompt": "Name three characteristics of a good website design.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9465, "prompt": "Generate 5 examples of past participles.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9483, "prompt": "Compose a story about enjoying the night stars.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9563, "prompt": "Provide an example of artificial general intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9604, "prompt": "Generate a list of 5 popular songs from the 1990s.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9654, "prompt": "Describe a traditional wedding ceremony you attended", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9664, "prompt": "Substitute the following word with a less formal synonym: exuberant", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9676, "prompt": "Describe a challenging problem your team faced in the past and how you solved it.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9692, "prompt": "Provide a realistic example of how AI can improve customer service.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9710, "prompt": "Compose a song using only the notes A and G", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9723, "prompt": "Cite an example of a song with a polyphonic texture.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9724, "prompt": "Describe parallelism in writing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9733, "prompt": "Create a close-ended prompt for a chatbot about sports news.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 9992, "prompt": "Rewrite the sentence \"The cat chased the mouse\" in the past tense.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10013, "prompt": "What is the geological term for an area of land consisting of thick ice sheets?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10070, "prompt": "Generate a description of a dream that a character might have.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10143, "prompt": "Create a piece of text describing the advantages of using solar energy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10145, "prompt": "How could data science help to reduce waste in a manufacturing plant?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10157, "prompt": "Name an animal that starts with the letter G.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10225, "prompt": "Name five major cities in the United States.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10251, "prompt": "How will the US Federal Reserve Bank’s interest rate hike affect the US economy?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10270, "prompt": "Name all the notes within an octave(including sharps & flats).", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10275, "prompt": "Generate a short story of 50-100 words.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10318, "prompt": "Create a function that takes a list of strings and returns a list without duplicates.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10322, "prompt": "Generate a random integer from 0 to 15 inclusive.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10398, "prompt": "Come up with a unique way to describe someone's personality", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10434, "prompt": "Create a cartoon character that resembles a mouse.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10472, "prompt": "Evaluate the following statement: \"The internet will replace physical stores.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10591, "prompt": "Come up with an example that demonstrates the use of irony.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10625, "prompt": "Compose a sentence using the word \"ubiquitous\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10633, "prompt": "Compare and contrast two methods to reduce carbon emissions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10732, "prompt": "Describe the visualization of a flock of birds migrating.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10759, "prompt": "List the ingredients needed to make a peanut butter and jelly sandwich", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10766, "prompt": "Suggest two negative consequences of the overuse of technology.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10824, "prompt": "Explain the difference between mass media and direct communication.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10876, "prompt": "Name two methods to reduce air pollution", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10913, "prompt": "Describe the properties of a triangle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10916, "prompt": "Identify three types of observational methods used in research and explain why they are used.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 10968, "prompt": "What is the annual average temperature in Svalbard, Norway?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11115, "prompt": "Generate a list of common wild animals in India", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11208, "prompt": "What could be the drawbacks of using automated process?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11383, "prompt": "Explain how climate change is impacting the Arctic.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11388, "prompt": "Generate a list of five characteristics of an ideal leader.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11470, "prompt": "Name a few scientific theories.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11476, "prompt": "What is the power output of a nuclear power plant?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11512, "prompt": "Give a definition for entropy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11841, "prompt": "Construct a programming code to reverse a string", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 11868, "prompt": "What are three modern trends that you find fascinating?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12014, "prompt": "Construct a SQL query to give the population of people aged between 20 and 30 in the cities of New York and Los Angeles.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12024, "prompt": "Provide a metaphor for “time”.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12081, "prompt": "Describe the habitat of lions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12116, "prompt": "Name a common cause of stress.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12128, "prompt": "Summarize the development of cars in the last century.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12202, "prompt": "Find three examples of British English slang.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12219, "prompt": "Develop a system to monitor gaming servers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12320, "prompt": "Explain the relationship between mass and weight.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12332, "prompt": "Describe a real-world application of reinforcement learning.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12388, "prompt": "Create a lunch menu for a family of 4.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12398, "prompt": "Explain the meaning of the proverb “too many cooks spoil the broth”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12432, "prompt": "Write a travel guide for Lapland, Finland.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12461, "prompt": "Please name two dangerous animals that live in Africa.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12476, "prompt": "Identify the type of noun in the sentence: \"I ate an apple.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12531, "prompt": "Edit the sentence \"She walking to school.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12667, "prompt": "Name three organic compounds.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12916, "prompt": "Create a prototype of a mobile application for tracking medication compliance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 12968, "prompt": "Generate an example of dialogue between two characters who disagree.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13023, "prompt": "Think of a joke involving an apple.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13084, "prompt": "Rearrange these words to form a question: Park you In went", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13165, "prompt": "Describe the president of the United States in three adjectives.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13419, "prompt": "Explain how two materials of the same mass will behave differently when exposed to cold temperatures.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13483, "prompt": "Rewrite the following sentence to make it positive: Deforestation is a global environmental crisis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13505, "prompt": "Find a recipe for a vegan chocolate cake", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13569, "prompt": "Generate a list of elements that young professionals must keep in mind when preparing for an interview.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13670, "prompt": "Name a few members of the LGBTQ+ community", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13800, "prompt": "Implement a program to reverse a string.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13810, "prompt": "What are the main elements of a persuasive essay?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13825, "prompt": "Develop a plan for dealing with procrastination.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13831, "prompt": "Come up with a strategy for improving safety in the workplace.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 13873, "prompt": "Identify a popular figure in the tech industry who is an example of success.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14024, "prompt": "Write a blog post discussing the importance of artificial intelligence in the field of medicine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14096, "prompt": "Explain the usage of an ontology in artificial intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14157, "prompt": "Generate a sentence to describe your favorite teacher.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14237, "prompt": "Write a weather forecast for next two days.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14346, "prompt": "Find the volume of a cube with side lengths of 6 cm. Output the answer in cubic centimeters.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14427, "prompt": "How can climate change be prevented?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14467, "prompt": "Create a marketing campaign that promotes ethical and sustainable items.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14485, "prompt": "Should I take a vitamin B supplement?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14508, "prompt": "Design a fitness plan for someone who wants to improve endurance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14509, "prompt": "What are the components of a well-balanced meal?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14542, "prompt": "Create a speech about important life lessons and deliver it in front of an audience.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14580, "prompt": "Create an example of a conversation between two friends", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14639, "prompt": "Generate the atomic number and symbol of five chemical elements", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14663, "prompt": "Describe the effects of climate change on the lifestyle of an East African farmer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14667, "prompt": "Come up with five key points about the following topic: 'psychopathology research'", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14683, "prompt": "Modify the following sentence to make it more active:\n\nThe house was rearranged by my father.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14698, "prompt": "Generate an interesting and unique animal.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14785, "prompt": "Edit this sentence so it has a clear meaning:\n\nThe machine with will open the door.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14824, "prompt": "Write down the ingredients you need to bake a cake", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14837, "prompt": "Describe the different parts of a camera.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14870, "prompt": "Imagine you are talking to a student during an interview for a scholarship. Write at least 3 questions you might ask.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 14964, "prompt": "Construct a sentence to explain what plagiarism is.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15055, "prompt": "Write a recipe for a simple pasta dish.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15116, "prompt": "Name a famous scientist in the field of genetics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15147, "prompt": "Explain the process of depositing money into a checking account.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15165, "prompt": "What reduces the risk of stroke?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15385, "prompt": "What would you do as a first step to combat anxiety?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15432, "prompt": "Generate a role-playing scenario", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15439, "prompt": "Rearrange this sentence to make it more dynamic: \"I always knew that I would make it.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15475, "prompt": "Write a sentence using a simile.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15574, "prompt": "Create an opening line for a story set in the future.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15588, "prompt": "Output the ASCII value of the character 'M'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15618, "prompt": "Provide five examples of words that use the '-ous' suffix.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15734, "prompt": "Write a script of a conversation between two people discussing the benefits of taking a break from work.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15752, "prompt": "List the four characters in the 1971 movie Willy Wonka and the Chocolate Factory", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15798, "prompt": "Create a dress code that would best fit a professional business environment.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15902, "prompt": "Come up with a creative way to show appreciation for someone", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15906, "prompt": "Explain the importance of the right to bear arms according to the Second Amendment.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 15950, "prompt": "Generate a given number within a specific range.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16048, "prompt": "Generate a list of five positive consequences associated with the rise of artificial intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16095, "prompt": "Name three things a person needs for a successful job hunt.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16149, "prompt": "Summarize the timeline of important events leading to World War II.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16225, "prompt": "Come up with a tagline for a fast-casual restaurant serving grilled cheese sandwiches.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16242, "prompt": "Identify two strong adjectives to describe an elephant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16369, "prompt": "Write a procedural text on how to make a peanut butter and jelly sandwich.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16395, "prompt": "What is the median age of all the US states?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16457, "prompt": "Find an interesting quote related to design.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16532, "prompt": "What are the main steps used in Machine Learning?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16552, "prompt": "Create a description of a character with a strong sense of independence and responsibility.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16556, "prompt": "What are some things one should consider before starting a business?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16582, "prompt": "Given a sentence, output the verb phrase and its tense: She had been dancing all night.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16663, "prompt": "What are the main steps in the process of data cleaning?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16680, "prompt": "Describe the concept of 360° feedback.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16706, "prompt": "Identify the geography feature of the following location: Egypt", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16721, "prompt": "Generate an appropriate response when an employee has tried his best to do a task but failed.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16746, "prompt": "Find the average monthly temperature of Los Angeles in January.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16803, "prompt": "Create an algorithm for solving a Tower of Hanoi problem.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16815, "prompt": "What are the steps to implement a convolutional neural network?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16840, "prompt": "Compare the benefits of eating healthy food with the benefits of exercising regularly.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16886, "prompt": "Comment on the following art piece by creating 3 thought-provoking statements.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16920, "prompt": "Describe a movie that takes place in outer space", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16964, "prompt": "Generate a few examples of digital content", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 16991, "prompt": "Generate a poem in haiku format.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17031, "prompt": "Suggest a snack for a 5 year-old for school.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17033, "prompt": "Create a name for a new laptop model.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17039, "prompt": "Give tips on how to make a good YouTube channel.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17097, "prompt": "Make a 3 sentence summary of the movie Avatar", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17103, "prompt": "Describe a common problem that data scientists face", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17271, "prompt": "Construct a regular expression that matches strings containing either 'cat' or 'dog'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17305, "prompt": "What active measures can be taken to combat climate change?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17308, "prompt": "Edit the following text to form a complete sentence: \"Find out what happened yesterday", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17399, "prompt": "What are three challenges a commuter might face?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17493, "prompt": "Generate a feature for a mobile application that can increase user engagement.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17612, "prompt": "Generate an API endpoint that returns a list of items", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17687, "prompt": "Arrange a meeting with your team next week.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17733, "prompt": "Differentiate between a plant and an animal cell", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17799, "prompt": "Generate a recipe for a classic apple pie.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17956, "prompt": "Tell me about the movie Star Wars.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 17962, "prompt": "Explain how to solve a Sudoku puzzle in three steps.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18013, "prompt": "Describe another way to make coffee.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18114, "prompt": "Paraphrase the sentence: I am looking forward to seeing my friends.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18288, "prompt": "Translate the phrase \"les filles mangent\" into English.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18298, "prompt": "Come up with a creative example of using the following idiom \"the best of both worlds\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18367, "prompt": "Create a list of descriptive words for an elephant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18469, "prompt": "Compare 2D and 3D shapes.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18489, "prompt": "Describe how technology is changing the world.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18496, "prompt": "Name three objects that would be found in a school cafeteria.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18517, "prompt": "What is the minimum wage in Mexico?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18652, "prompt": "Write a one minute speech about the importance of reading", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18720, "prompt": "Identify the type of pronoun in the sentence \"He will arrive by 5 pm\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18825, "prompt": "Name 4 planets in Earth's solar system.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18846, "prompt": "Design a mathematical algorithm for finding the greatest common divisor of two numbers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 18915, "prompt": "Convert this sentence from passive to active -\nThe door was opened by her", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19104, "prompt": "Explain the meaning of the phrase \"you reap what you sow\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19151, "prompt": "Suggest some strategies for online customer engagement", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19187, "prompt": "Write a Python program to check if a given string is a palindrome or not.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19204, "prompt": "What is a common name for the species Felis silvestris catus?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19246, "prompt": "Explain the difference between natural and synthetic fibers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19267, "prompt": "Identify the hypernym of \"altered state\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19271, "prompt": "Generate a customer satisfaction survey.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19272, "prompt": "Generate a metaphor that can be used to describe a sunset", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19348, "prompt": "Compose a humorous poem", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19451, "prompt": "What are the ingredients necessary for making a basic brownie?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19527, "prompt": "Describe the economic benefits of working from home.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19541, "prompt": "Explain the purpose of manual data entry?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19547, "prompt": "Generate a list of health benefits of playing football.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19636, "prompt": "Show me a 3D visualization of a car.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19696, "prompt": "Analyze and explain the following quote: “Breaking up with someone is like breaking legs. It’s slow, painful, and no one likes it.”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 19948, "prompt": "Brainstorm a list of possible business ideas", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20057, "prompt": "Compare and contrast the Hippo signaling pathway and the MAPK cascade.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20137, "prompt": "Tell the story of the impact of coronavirus on the US economy in five sentences.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20157, "prompt": "Describe the process of geothermal energy production.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20184, "prompt": "Report the scientific name for the African Elephant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20200, "prompt": "How would you design an algorithm for summarizing text?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20211, "prompt": "Explain the meaning of the idiom \"turn a blind eye\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20231, "prompt": "Create a mnemonic to help remember the meaning of the word \"reconcile\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20321, "prompt": "Provide an example of a 5-year career plan", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20453, "prompt": "Design a voice interface for ordering a pizza.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20457, "prompt": "Describe the tastes and texture of a mango.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20503, "prompt": "Generate a list of questions that could be used to survey a customer’s satisfaction level.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20516, "prompt": "Name two benefits of using a computer to create a program.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20552, "prompt": "Create a reward system for employees that shows appreciation but also encourages productivity.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20562, "prompt": "Suggest a use of machine learning for a retail store.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20570, "prompt": "Select three websites to research a topic.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20580, "prompt": "Name 3 diseases found early in a baby's life.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20610, "prompt": "Identify five statistical measures that are important for evaluating the performance of a machine learning model", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20622, "prompt": "Brainstorm ways to reduce energy consumption in a home.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20662, "prompt": "Construct a SQL query that finds all rows in a table with 'apple' in their description.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20679, "prompt": "What is the most successful marriage proposal in history?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20762, "prompt": "Come up with three words that begin with the letter \"p\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20798, "prompt": "What is the relationship between an insurer and an insured?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20826, "prompt": "Name five organs in the human body.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20867, "prompt": "Paraphrase the sentence:\n\"I'm traveling to France next week\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 20877, "prompt": "Name three famous musical pieces composed before 1950.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21071, "prompt": "List 5 popular online streaming services.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21308, "prompt": "Compare books and movies.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21310, "prompt": "Generate a word problem that requires the four basic operations:", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21374, "prompt": "Name five sports and the countries they originated in.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21388, "prompt": "Generate a creative sentence describing the time of day 11 am.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21516, "prompt": "Describe the qualities of an ideal project manager.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21518, "prompt": "Write a C++ program to find the maximum element in an array of numbers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21526, "prompt": "Create a debate about the potential benefits and drawbacks of artificial intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21536, "prompt": "Summarize the main themes in Ray Bradbury's Fahrenheit 451", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21591, "prompt": "Rewrite this sentence: \n\"John ran and ran until he couldn't run anymore.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21620, "prompt": "Create an analogy that compares an eagle to a hurricane.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21651, "prompt": "Generate a sentence which expresses gratitude.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21666, "prompt": "Spell out \"happy\" in sign language", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21738, "prompt": "Re-write the following sentence to make it more concise:\n\nThe way the breeze scarped across the ocean surface was beautiful.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21777, "prompt": "Name the four functions of money?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21823, "prompt": "Create an entity recognition system for a given dataset.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21848, "prompt": "Evaluate the following statement \" The world is better now compared to 10 years ago.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21887, "prompt": "List four kinds of natural disasters.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21892, "prompt": "Come up with a list of a few activities to do today.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21955, "prompt": "Explain the concept of Chinese Room Argument in AI.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21988, "prompt": "Describe the person who had the biggest impact on your life.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 21993, "prompt": "Suggest an effective way to debug a software program.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22089, "prompt": "Calculate the tax rate for an employee with a salary of $75000 in California.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22129, "prompt": "Create a story based on the following premises: a frustrated robot, huge city, unreliable AI.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22175, "prompt": "Find an article about the future of blockchain technology", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22206, "prompt": "What are the benefits of collaborating with others online?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22214, "prompt": "Find the difference between 55°F and -5°F.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22307, "prompt": "Name three of the most important professional skills.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22424, "prompt": "Brainstorm 3 ways to reduce noise pollution.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22510, "prompt": "Generate a proverb with the words \"history\" and \"actions\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22533, "prompt": "Describe the life of a bee in 100 words.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22589, "prompt": "Generate a 5-word metaphor for loneliness.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22606, "prompt": "Give two examples of how technology can improve education.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22694, "prompt": "Find the latest news about the US presidential election.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22767, "prompt": "Suggest three practical steps that a business can take to reduce waste.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22778, "prompt": "Describe the geology of the Rocky Mountains", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22789, "prompt": "Create a mockup of a website for an online retail store", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22944, "prompt": "Name four key components of a computer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 22959, "prompt": "Suggest a way to create a more efficient workflow.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23139, "prompt": "Write a hypothetical dialogue between two people discussing the effect of technology on communication.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23289, "prompt": "Generate an original poem with the title \"Life\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23404, "prompt": "Find a word that means \"an intense feeling of deep affection\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23461, "prompt": "Generate a list of classic American cars from the 1950s.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23486, "prompt": "Explain the benefits of working remotely.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23535, "prompt": "Come up with a creative way to distribute invitations for a birthday party.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23552, "prompt": "List down 5 characteristics of a good employee", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23588, "prompt": "We want to set up a vacation alert on our emails from March to October. How can we do it?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23594, "prompt": "Mention a popular natural language processing task.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23724, "prompt": "Compare the differences between robots and humans.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23830, "prompt": "Create a business plan for an online business.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23909, "prompt": "Name one important consequence of deforestation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23923, "prompt": "Prove that 1+2+3+4+5 is equal to 15.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 23976, "prompt": "You are asked to provide an example of a programming language commonly used for artificial intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24018, "prompt": "Name two benefits of eating more plant-based proteins.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24163, "prompt": "Explain how a machine learning algorithm works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24213, "prompt": "Generate a creative way to use the following objects: plate, pillow, shoe", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24232, "prompt": "Identify three specific benefits of using 3D printing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24370, "prompt": "Devise a team motto for a robotics team.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24505, "prompt": "Explain the TV rating system for parents.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24606, "prompt": "Generate a paragraph with the topic \"Digital Transformation\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24771, "prompt": "Reflect on how the technological advancement has changed the entertainment industry.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24781, "prompt": "How would you write a story about a magical bird?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24860, "prompt": "Rewrite the following sentence using proper grammar: \"imma gonna try.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 24869, "prompt": "What is the most important thing to remember when delivering a presentation?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25088, "prompt": "Answer the following question: How can machine learning be used in marketing?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25106, "prompt": "Describe what a monotheistic religion is.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25123, "prompt": "Name some of the most used programming languages for AI.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25174, "prompt": "Trace the flow of energy through a food chain.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25204, "prompt": "Construct an algorithm for detecting fake news.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25321, "prompt": "What is the surface area of a cube whose edges are 6 ft long?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25355, "prompt": "Generate a conversation between two people about a new movie.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25367, "prompt": "How many cups are in one gallon?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25426, "prompt": "Outline a recruitment process from start to finish.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25512, "prompt": "Name a dessert that originates from France", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25578, "prompt": "Name three advantages of using public transportation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25593, "prompt": "How can governments reduce their emissions?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25646, "prompt": "Write a novel opening sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25683, "prompt": "What characteristics make a movie a romantic comedy?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25719, "prompt": "List 5 popular books in the fantasy genre.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25803, "prompt": "How would you measure the success of a website?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25870, "prompt": "Identify the continents of the world", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25955, "prompt": "Create a list of five questions about the ocean", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 25995, "prompt": "Create a list of 8 questions to ask prospective online tutors.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26008, "prompt": "Generate a list of five positive qualities a good leader should have.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26042, "prompt": "Rewrite the sentence: \"This car runs very fast\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26052, "prompt": "Explain what is the perceptron algorithm.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26057, "prompt": "Give me a short description of an animal that lives in the ocean.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26165, "prompt": "Give a detailed plan for a 30-minute exercise routine", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26168, "prompt": "Identify the masculine and feminine forms of the word \"Wolf\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26249, "prompt": "Change this sentence to make it more concise: She was always an obedient girl and was never late.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26258, "prompt": "Write a letter to a friend about a bad experience you had.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26305, "prompt": "Describe a protagonist of a dystopian novel.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26310, "prompt": "List steps for preparing a traditional French omelet", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26378, "prompt": "Compare and contrast the beliefs of Buddhism and Hinduism.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26410, "prompt": "Explain the concept of breakeven price for a business.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26476, "prompt": "Search the internet for a tutorial on how to tie a bow tie.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26477, "prompt": "Make a shopping list for a healthy dinner that serves 4 people.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26509, "prompt": "How long is a marathon?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26510, "prompt": "Come up with a new way to make waffles.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26547, "prompt": "Correct spelling mistakes in these sentences:\n\"He went to the stroer to buy somethign\"\n\"She loves eating choclate cake\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26626, "prompt": "Write a news headline about a successful film and the impact it has on the industry.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26653, "prompt": "Identify a unique solution to reduce single-use plastic waste.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26696, "prompt": "Write 10 sports terms and their definitions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26720, "prompt": "Rewrite this sentence to make it more concise:\nIt might be possible for us to do an online meeting instead.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26741, "prompt": "Rewrite the following sentence so that it does not contain the word \"expensive\":\n\"Sunglasses can be an expensive accessory\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26825, "prompt": "Describe how to model a curve in linear regression.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26866, "prompt": "How do you plan to save money for a big purchase?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 26948, "prompt": "Find two interesting facts about the history of the automated teller machine (ATM).", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27043, "prompt": "Identify the key components of a database management system (DBMS).", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27063, "prompt": "What are the three most important values to live by?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27064, "prompt": "Who are the most influential figures in the world?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27155, "prompt": "Describe the primary benefit of using a social media marketing strategy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27165, "prompt": "Describe the origins of the Great Wall of China.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27207, "prompt": "Create an input that triggers a response from the assistant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27261, "prompt": "Explain to me the concept of relativity.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27302, "prompt": "Write a logic equation", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27303, "prompt": "Construct a conflict in a story.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27392, "prompt": "Paraphrase the sentence\n\"We spent a lot of time looking at data sets.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27407, "prompt": "Generate a list of numbers that are divisible by both 2 and 5.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27443, "prompt": "How many years have passed since 1950?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27497, "prompt": "Explain what \"random sampling\" is.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27521, "prompt": "Create a 3D design of a vacation home", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27541, "prompt": "Make a list of ten things people should consider when choosing a health insurance plan.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27567, "prompt": "Generate two marketing taglines for a health-focused tech product.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27574, "prompt": "Summarize the challenges and benefits of using AI for business automation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27669, "prompt": "How can I improve my customer service skills?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27715, "prompt": "Document the cause-and-effect of sleep deprivation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27803, "prompt": "Explain why a firewall is important for network security.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27903, "prompt": "Generate a paragraph of conversational English.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 27980, "prompt": "Compare and contrast emotional intelligence and cognitive intelligence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28081, "prompt": "Edit the following sentence: He attending the party.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28133, "prompt": "Generate a list of current trends in interior design.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28189, "prompt": "Convert the date “7/3/21” from the American format to the European format.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28252, "prompt": "Generate a creative description of a pet-sitting service.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28336, "prompt": "Draft a brief paragraph about the advantages of living in a major city.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28419, "prompt": "Explain why it is important to understand basic geometry in AI.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28499, "prompt": "Formulate a multiple choice question about American government politics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28541, "prompt": "Explain why governments must collect taxes from citizens", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28548, "prompt": "Create a data modeling design for a system to track medical records.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28552, "prompt": "Brainstorm a concept for a new mobile application.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28556, "prompt": "Identify the best place to view a sunset in India.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28635, "prompt": "Identify five characteristics of a good team leader.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28665, "prompt": "Create a bulleted list of the benefits of automatic cars.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28689, "prompt": "Explain how touch screen technology works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28733, "prompt": "How can AI be used to reduce bias and discrimination?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28773, "prompt": "Generate a phrase that viewers would use in a review of a movie.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28830, "prompt": "Explain why labor unions have become less popular in the past few decades.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28862, "prompt": "Explain how someone can remain motivated when working from home.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28864, "prompt": "Invent a new recipe using the following ingredients: apples, onions, garlic, and olive oil.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28868, "prompt": "Create a research outline for a paper that examines the causes of poverty in the United States.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 28955, "prompt": "Identify the type of the following sentence:\n\nMy family went hiking in the forest last weekend.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29119, "prompt": "List some applications of contact tracing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29163, "prompt": "Which algorithm is best for predicting stock prices?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29205, "prompt": "What is a useful tool to help people stay productive during the working day?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29210, "prompt": "How can I make a classic Manhattan cocktail?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29254, "prompt": "Identify the cumulative adjectives in the phrase \"a tall, dark, and handsome man\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29274, "prompt": "Which musical instrument is known as the King of Instruments?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29376, "prompt": "List four characteristics of a democratic system.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29384, "prompt": "Explain why 'practice makes perfect'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29420, "prompt": "Explain the differences between the 7 Chakras.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29436, "prompt": "Generate a haiku poem in 5-7-5 syllable format.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29443, "prompt": "Describe the painting “The Sunrise” by Claude Monet", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29468, "prompt": "Find an example of a business that has successfully used creative marketing tactics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29480, "prompt": "Make recommendations for how a business could reduce their environmental impact.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29485, "prompt": "Explain why it's important to clean and prepare data before analysis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29573, "prompt": "Create a sound system for a library.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29576, "prompt": "Predict the future direction of the stock market.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29707, "prompt": "Name 3 famous landmarks", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29753, "prompt": "Describe your favorite vacation spot.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29836, "prompt": "Draft a contract ensuring a safe environment for a new employee.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29912, "prompt": "Generate five questions related to nuclear physics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29913, "prompt": "List three benefits of using social media.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29978, "prompt": "Explain why the result of 4 / 2 = 2 is accurate.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 29988, "prompt": "Make a list of 5 advantages of living in the countryside", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30017, "prompt": "Compute the floor function of 2.2", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30019, "prompt": "Calculate the area of a trapezoid with sides of 5 and 6 and height of 8", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30020, "prompt": "Find the date in three weeks", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30042, "prompt": "Design a survey to collect customer feedback on the quality of a product.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30046, "prompt": "Create a list of product features for an e-commerce website.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30056, "prompt": "Compare the plots of Harry Potter and the Sorcerer's Stone and Harry Potter and the Chamber of Secrets.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30058, "prompt": "Summarize the concept of \"survival of the fittest\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30068, "prompt": "What is the past participle of the word “sing”?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30072, "prompt": "Describe the characteristic of a novel.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30082, "prompt": "Describe the nutritional benefits of adding carrots to a diet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30101, "prompt": "Name and describe three different strategies for managing stress.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30103, "prompt": "Name three furniture items that would be suitable for a bedroom.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30159, "prompt": "Write a horror story that focuses on the fear of technology.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30162, "prompt": "Create a dialogue between two friends discussing the importance of history.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30214, "prompt": "Provide a list for the 7 wonders of the ancient world", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30261, "prompt": "List three reasons for preserving biodiversity.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30323, "prompt": "Explain the main concept and purpose of the open-source software package \"Keras”?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30326, "prompt": "What would be a good use case for machine learning in the medical field?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30384, "prompt": "Create a semantically correct sentence from the following words: \n‘overwhelmed’, ‘customer’, ‘help’.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30400, "prompt": "Explain the three basic tenants of traditional Buddhism.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30461, "prompt": "Write a description of a painting in the style of impressionism.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30497, "prompt": "Summarize the steps that businesses must take in order to meet their carbon emissions goals.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30552, "prompt": "Suggest one craft activity that can be done indoors.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30609, "prompt": "Describe the star formation process.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30744, "prompt": "Develop a marketing strategy for a hypothetical pet food company.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30860, "prompt": "You are asked to create a website for a home improvement store.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30887, "prompt": "Name three tools used in a chemistry lab", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 30888, "prompt": "Identify the primary benefit of using a web application", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31036, "prompt": "Give 3 tips related to the topic of travel", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31048, "prompt": "Find the meaning of the idiom “catch a break”.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31119, "prompt": "Generate a list of ways to live more sustainably.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31133, "prompt": "Generate a causal argument that explains why solar energy is preferable over coal.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31145, "prompt": "Name five English irregular verbs.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31154, "prompt": "Write an email to a potential client to inquire about their application process.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31195, "prompt": "Classify the following mammals: bat, coral reef, whale", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31235, "prompt": "Make a list of 5 names that begin with the letter 'D'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31242, "prompt": "List three unique features of a zebra", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31310, "prompt": "Generate a 5-sentence anecdote related to technology.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31320, "prompt": "Name at least 3 reasons why people buy luxury items.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31370, "prompt": "Provide four ideas to boost employee morale.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31374, "prompt": "My elderly father suffers from memory problems - what can I do to help him?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31381, "prompt": "Construct a job interview question that tests the awareness of an applicant about the initial public offering (IPO).", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31394, "prompt": "Name 5 major cities in the US", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31479, "prompt": "Generate a story involving a lost pet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31542, "prompt": "Develop a training protocol for new employees.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31656, "prompt": "Construct the C++ program that prints a message \"Hello World\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31738, "prompt": "List some applications for a smartphone.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31845, "prompt": "Identify 3 freshwater fish species", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31904, "prompt": "Design questions for an AI assistant that can distinguish between stated and unstated requirements in a job posting.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 31942, "prompt": "Identify five ways to recycle plastic.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32035, "prompt": "Suggest an online course suitable for a middle school student with an interest in web design.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32095, "prompt": "Identify a potential problem with the internet and then suggest a solution.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32226, "prompt": "Construct a meaningful haiku poem.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32239, "prompt": "Create a script that prints the number 1 to 10.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32296, "prompt": "Make an Italian pasta dish.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32331, "prompt": "What steps should someone take before running a meeting?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32343, "prompt": "Find and explain an example of a false assumption.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32356, "prompt": "Answer the question: Have there been any changes to who can vote in the US over the years?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32383, "prompt": "Write a narrative about a brave lion.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32387, "prompt": "Make a suggestion for an anniversary gift for a husband.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32397, "prompt": "Suggest a funny pun (not vulgar) based on the word \"taco\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32515, "prompt": "Explain why deep neural networks are particularly useful for natural language understanding.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32559, "prompt": "Arrange the words in the following sentence to form two new sentences of equal meaning:\n\nRoad cars river crossing", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32573, "prompt": "Create a meme summarizing the importance of maintaining a healthy lifestyle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32579, "prompt": "Name three software tools for data visualization.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32585, "prompt": "Can you name a few advantages of using a fermentation process in food production?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32764, "prompt": "Name two famous monuments in Washington D.C.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32772, "prompt": "Summarize the story of 'Goldilocks and the Three Bears'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32836, "prompt": "Develop a way to extend the lifecycle of a battery.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32868, "prompt": "Create a story with the following characters: a dragon, a knight, and a wizard.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32912, "prompt": "Explain the concept of interest rate.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32916, "prompt": "Explain why laughter is important for one's well-being.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32934, "prompt": "Develop an AI model that can forecast sales", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32965, "prompt": "Collect data about smartphone usage by state in the US.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 32982, "prompt": "Explain why having good communication skills is important in a team.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33087, "prompt": "Generate a list of ten healthy alternatives to sugary snacks.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33116, "prompt": "How can we lower the rate of food spoilage?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33118, "prompt": "Name five principles of sustainable development.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33128, "prompt": "For an online e-commerce store, come up with an effective way to track customer behavior and customer lifetime value.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33201, "prompt": "Generate a witty one-liner about robots.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33258, "prompt": "Name a famous love story.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33361, "prompt": "Generate a list of 6 words that can be used to describe emotions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33390, "prompt": "Answer this true-or-false question: Climate change is a pressing global issue", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33410, "prompt": "Identify three benefits of using organic fertilizer over chemical fertilizer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33704, "prompt": "Provide me 3 facts about penguins", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33766, "prompt": "Provide a code snippet to print the string \"Dogs are the best\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33771, "prompt": "Count the number of words in the sentence \"I want to go for a walk\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33786, "prompt": "Generate a sentence using the homonym 'would'.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33838, "prompt": "Describe the process for making a PB&J sandwich.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33840, "prompt": "Write a cinquain poem about family", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 33995, "prompt": "Generate a joke about two aliens.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34074, "prompt": "Explain the basics of HTML to a beginner.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34100, "prompt": "Come up with a blog post title that is related to online learning.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34160, "prompt": "List the steps needed to become a dental assistant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34188, "prompt": "Create a regular expression that matches a valid UK phone number.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34192, "prompt": "Classify this sentence: \"My dog loves to chase the ball.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34230, "prompt": "Name 5 baby animals", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34287, "prompt": "Explain the importance of the notary public in the government.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34460, "prompt": "Provide an example that would demonstrate knowledge of human anatomy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34583, "prompt": "Please provide a brief explanation of the differences between a deep learning algorithm and a traditional machine learning algorithm.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34598, "prompt": "Write a short essay explaining why physical education is important in schools.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34673, "prompt": "Automatically generate a random PIN code", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34723, "prompt": "Edit the following sentence by replacing the words in bold \nHe found it hard to memorize his new job duties", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34746, "prompt": "Describe a city that has the perfect balance of work and life.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34751, "prompt": "Generate an idea for a creative story about a knight going on an adventure.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34753, "prompt": "Come up with a slogan for a company that specializes in travel services.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 34774, "prompt": "Generate a variety of titles for a news article about the new coronavirus vaccine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35026, "prompt": "Describe in two sentences the difference between a programming language and a markup language", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35046, "prompt": "Find 3 types of humor used in the movie “Mean Girls”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35067, "prompt": "Draft a tweet in support of the Black Lives Matter movement.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35107, "prompt": "Describe how characters in a story might react if a tornado were to hit their town.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35127, "prompt": "Generate an original dialogue for an argument between two people.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35130, "prompt": "Give two examples of a food with a high fiber content.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35138, "prompt": "Suggest a website for creating free logos", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35203, "prompt": "Write a blog post about 5 tips to take care of your skin.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35279, "prompt": "Explain two ways artificial intelligence can be used in medicine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35315, "prompt": "Design a logo that could represent a new online book store.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35353, "prompt": "Explain the differences between international and local businesses.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35370, "prompt": "Name 5 common sorting algorithms", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35416, "prompt": "Please provide three example of a rural area.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35563, "prompt": "Describe the sights, smells, and sounds of a beach.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35592, "prompt": "Can you make a word cloud out of these three words: art, beauty, and imagination?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35616, "prompt": "Write a brief description of what a mobile app would look like", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35653, "prompt": "Get the weather forecast for tomorrow in London.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35707, "prompt": "Summarize the debate about global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35755, "prompt": "Name five famous landmarks in Paris.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35768, "prompt": "How does the Earth's tilt affects its climate?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35777, "prompt": "Write a code snippet that prints the first n prime numbers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35832, "prompt": "Generate a list of 5 things needed to camp in the wild.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35907, "prompt": "Describe two different designs for a website and their respective advantages.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35911, "prompt": "Put together a memorial day speech", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35944, "prompt": "Come up with an imaginative story about a magical forest.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 35970, "prompt": "Find out which technology company has the most employees.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36078, "prompt": "Generate a code snippet for sorting an array in ascending order.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36115, "prompt": "Generate a list of ten professions in the engineering field.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36181, "prompt": "Create a user interface for a chatbot", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36355, "prompt": "Identify the type of quadrilateral formed by the points (1, 2), (3, 4), (5, 10), and (7, 6).", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36416, "prompt": "List three popular beliefs about men that are not true", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36443, "prompt": "List two properties of a mineral.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36451, "prompt": "Output a story involving a character who travels through time.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36455, "prompt": "Generate an employee feedback based on performance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36543, "prompt": "Explain the difference between an obligate aerobe and an obligate anaerobe.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36602, "prompt": "Generate a sentence using the modal verb ‘may’.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36636, "prompt": "Follow the given example and create a poem about a passionate sunset.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36639, "prompt": "Come up with a main character and a conflict they experience.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36690, "prompt": "Compose an AI-powered story.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36727, "prompt": "Name different devices that are powered by an internal combustion engine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36736, "prompt": "List the countries in the South American continent.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36743, "prompt": "Explain why it is important to have good communication skills.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36797, "prompt": "Construct a query to search for documents with the keyword 'GPT'", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36899, "prompt": "Construct a sentence that uses the words clutch, intricate and trifling.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36901, "prompt": "Translate \"What's your name?\" into French.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 36969, "prompt": "Describe the sound of the wind on a sunny day.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37014, "prompt": "Write a story about an imaginary news reporter.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37157, "prompt": "What activities can be done to reduce our carbon footprint?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37166, "prompt": "Name three ingredients that are used to make pizza.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37183, "prompt": "Explain the differences in the voting process between the UK and the US", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37194, "prompt": "Name a major world event of the past 10 years.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37281, "prompt": "How can organizations promote gender equality in the workplace?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37346, "prompt": "List 3 breakfast food items.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37387, "prompt": "What advice would you give to someone considering a career in Artificial Intelligence?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37469, "prompt": "What are the economic implications of an aging population?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37481, "prompt": "Construct an invalid logical argument.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37493, "prompt": "Suggest three careers in the medical field", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37568, "prompt": "Give three examples of the Doppler effect.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37608, "prompt": "Calculate the sum of 17 and 5. Output one number.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37772, "prompt": "Describe the evolution of communication technology.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37803, "prompt": "How does the addition of water affect the boiling point of a substance?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37846, "prompt": "Name 5 unique activities that you can do with your friends without leaving the house.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37862, "prompt": "Provide 3 examples of emotions commonly experienced by humans.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 37936, "prompt": "Suggest some resources to learn Spanish.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38012, "prompt": "Create a chart detailing the monthly rent prices of five different cities.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38036, "prompt": "Calculate 3 + 4 - 1.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38060, "prompt": "Generate a sentence that has the same meaning as this sentence: \"The man was determined to succeed in his endeavor.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38062, "prompt": "Arrange these words to make a meaningful short story: \"cat, midnight, bat, forest, hide\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38137, "prompt": "Are humans smarter than computers?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38149, "prompt": "Generate a checklist for getting a job", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38197, "prompt": "Come up with five creative strategies to market a new e-book.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38221, "prompt": "Generate a list of possible future features for the GPT model.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38276, "prompt": "Name a word that rhymes with \"boat\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38319, "prompt": "Create a set of questions to ask in an interview for a programmer role.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38371, "prompt": "Create an algorithm to detect plagiarism between two pieces of text.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38449, "prompt": "Reword the following sentence without changing its meaning: I'm excited to move to the new house", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38502, "prompt": "Describe the experience of going to a restaurant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38528, "prompt": "Develop an algorithm for calculating the average of two numbers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38567, "prompt": "Name five science fiction movies from 2000-2012.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38569, "prompt": "Explain why cell phones should not be allowed in the classroom.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38578, "prompt": "Generate a list of 5 potential consequences of global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38654, "prompt": "How would you define the concept of 'resilience'?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38709, "prompt": "Generate a speech to convince customers to buy a product.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 38839, "prompt": "Create a flow-chart for baking a cake", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39069, "prompt": "Generate a story about a world that never experiences darkness.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39183, "prompt": "Write a C# program that prints out the lyrics of the ABC song.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39218, "prompt": "Name one data augmentation technique and how it works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39282, "prompt": "Insert the proper punctuations in the following sentence:\n\nThe scientists took a sample of the soil", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39301, "prompt": "Write a story about the the adventures of two friends during their summer vacation.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39369, "prompt": "Generate a tweet about the benefits of reading for children.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39372, "prompt": "Convert the date July 28th, 2020 to a Unix timestamp.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39387, "prompt": "Write a two-sentence review for the movie \"Star Wars: The Last Jedi\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39416, "prompt": "Choose two words that are antonyms of each other.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39426, "prompt": "Create a REST API which adds two numbers provided by the user.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39433, "prompt": "Write a poem that is 20 words long.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39494, "prompt": "Name a sport that is popular in Italy", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39495, "prompt": "Explain the process of how a bill becomes a law.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39503, "prompt": "State a law of physics", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39557, "prompt": "Write a story about an inspiring person.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39569, "prompt": "Explain the impact of weather change on businesses.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39619, "prompt": "Add three interesting facts about Portugal", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39658, "prompt": "Evaluate how good ice cream is for a healthy diet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39779, "prompt": "List three goals of AI safety research.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39780, "prompt": "Explain how machine generalization works.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39791, "prompt": "Explain why machine learning is a powerful tool for data analysis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39845, "prompt": "Come up with a catchy birthday message for a friend.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39850, "prompt": "What is the title of the 23rd episode of the thirteenth season of The Simpsons?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39867, "prompt": "Explain why the following event is a major historical turning point: The invention of the printing press.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39910, "prompt": "Create a joke using the following words: parachute, rubber band, waffle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 39938, "prompt": "List three examples of an internal control system.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40038, "prompt": "Calculate the hypotenuse of a triangle when one side is 4 and the other is 3.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40084, "prompt": "Generate a plausible headline for a news article related to the technology industry.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40243, "prompt": "Describe a real-life example of how artificial intelligence is currently being used.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40249, "prompt": "Describe ways computer scientists can use their knowledge and skills to address challenges posed by climate change.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40254, "prompt": "During the Spanish-American War, how many of the US troops were in Cuba?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40262, "prompt": "Generate a Shakespearean insult.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40438, "prompt": "Assemble an IKEA chair according to the given instructions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40467, "prompt": "Generate a list of five resources a student might use to research a paper on renewable energy sources.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40520, "prompt": "Reformat the following sentence to make it sound more natural: \"She covers a lot of material in her classes''", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40525, "prompt": "Rewrite the sentence so it implies the opposite meaning: \"My boss was very pleased about my work.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40605, "prompt": "Suggest a metric for deciding which model performs better for a given problem.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40654, "prompt": "Generate a name for a website about sustainable living.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40709, "prompt": "Compare and contrast leadership and management.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40747, "prompt": "Summarize what you think is the importance of data science.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40778, "prompt": "Suggest 3 strategies for reducing the negative effects of global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40889, "prompt": "Compare a cat and a dog.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 40957, "prompt": "What is a common way to measure success?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41037, "prompt": "List some common punctuation marks.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41061, "prompt": "Rewrite the following sentence to use the present perfect tense:\n\nShe wrote a letter yesterday.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41068, "prompt": "Give three uses of baking soda.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41100, "prompt": "Write a \"good luck\" message in response to an upcoming exam.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41177, "prompt": "What’s the legal drinking age in the U.S.?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41301, "prompt": "Explain why exponential growth is dangerous.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41383, "prompt": "How many hours is 1.4 days.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41413, "prompt": "Generate a cartoon drawing of a cat.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41424, "prompt": "Describe a time you had to devise a creative solution for a problem.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41443, "prompt": "Describe 5 advantages of cloud computing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41463, "prompt": "How would you use linear regression to predict the age of an ancient tree?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41668, "prompt": "Outline the advantages of buying in bulk.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41727, "prompt": "Create a fun game for two people.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41734, "prompt": "Translate this sentence to Spanish: \"I would like an apple juice.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41788, "prompt": "Create a persuasive argument on why schools should offer more computer science classes.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41794, "prompt": "Find a quote from a well-known celebrity.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41810, "prompt": "Create an example of a song title with a figurative meaning.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41822, "prompt": "Play the first 2 minutes of the song \"Africa\" by Toto.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41831, "prompt": "Generate an algorithm for the game Hangman.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41865, "prompt": "Name five key elements of the United Nations' mission.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 41968, "prompt": "Name the event that triggered the French Revolution.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42032, "prompt": "Provide an example of the proper way one should greet someone in German.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42062, "prompt": "Write a definition of the term “natural language processing” in less than 50 words.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42072, "prompt": "Describe the effect of the global pandemic on economies around the world", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42107, "prompt": "Imagine an alien visiting planet Earth for the first time. Describe what the alien might think of the planet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42134, "prompt": "What are the stages of the user-centered design process?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42156, "prompt": "Name a strategy game", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42164, "prompt": "What are the five most important factors to consider when designing a mobile app?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42183, "prompt": "List three tips for studying effectively", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42244, "prompt": "Transform these words into a sentence: Car - Ran - Windshield", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42253, "prompt": "Rank the importance of customer loyalty programs.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42328, "prompt": "Provide a set of instructions for playing a game of checkers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42337, "prompt": "Write a postcard to a friend", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42355, "prompt": "List three types of archetypes in literature.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42388, "prompt": "Produce a list of common words in the English language.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42451, "prompt": "Find the reaction enthalpy of this reaction: 2H2 +O2 → 2H2O", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42456, "prompt": "Give a real life example of the law of inertia.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42463, "prompt": "Describe the differences between deep learning and machine learning in one sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42469, "prompt": "Come up with a name for a software that helps people identify possible investment opportunities.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42515, "prompt": "Make a list of common methods for debugging software.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42594, "prompt": "Describe the color navy blue.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42634, "prompt": "How does artificial intelligence impact our daily life?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42676, "prompt": "What is the Chinese zodiac sign for 1994?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42697, "prompt": "What will happen if we mix 100ml of water with 30ml of vinegar?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42709, "prompt": "How does artificial intelligence assist in medical diagnosis?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42735, "prompt": "Describe how an ecosystem functions.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 42997, "prompt": "Develop a business plan to start a new restaurant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43061, "prompt": "Calculate the roots of the equation x**2 - 4x + 3 = 0", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43120, "prompt": "Identify two jobs require use of a laptop computer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43156, "prompt": "Explain the importance of networking for a job search.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43166, "prompt": "Complete the following sentence: Life is not about finding yourself, it’s about _____ .", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43269, "prompt": "Can you explain the rules of chess?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43359, "prompt": "Come up with a slang term for the phrase \"working hard\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43413, "prompt": "Change this sentence to make it less formal: \n\"It would be greatly appreciated if you could provide us with the necessary information.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43449, "prompt": "When was the first successful powered flight made?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43520, "prompt": "Compose a sentence containing the words \"capricious\" and \"obscure\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43546, "prompt": "Group the following three movie genres: horror, romance, comedy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43555, "prompt": "Identify an example of a product with network effects.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43631, "prompt": "Describe a feature of a wind turbine.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43805, "prompt": "Given two datasets, one containing animal photos and another containing plant photos, how would you train a model to identify the two?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43881, "prompt": "Tell what fraction one third is equal to?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 43913, "prompt": "Write an advertising slogan for a new type of cereal.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44021, "prompt": "Restate the statement in conversational form: \"We must take actions to reduce global warming.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44034, "prompt": "Name a common disease that affects the lungs.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44167, "prompt": "Choose the best answer to why continuous prompts display waywardness.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44170, "prompt": "Find the 10 most common symptoms of appendicitis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44178, "prompt": "What is the Difference between Networking and Network Security?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44184, "prompt": "Construct a sentence using the following words: elephant, pink, polka dots.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44209, "prompt": "Classify the following sentence as a statement, question or command:\n\"Can you help me?\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44306, "prompt": "Design an interesting architectural space.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44310, "prompt": "Customize a recipe for crunchy pancakes.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44429, "prompt": "Create a philosophy statement in 1 sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44447, "prompt": "Summarize the key points of Odysseus' journey from Troy to Ithaca.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44465, "prompt": "Edit this sentence to make it more persuasive: \"I think we should buy the car\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44476, "prompt": "Describe a creative way to use wearables as part of a marketing campaign.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44529, "prompt": "Create a list of four characteristics of a good leader.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44570, "prompt": "Create a catchy headline for an article on data privacy", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44726, "prompt": "Rewrite the following sentence using the comparative degree: My brother is tall.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44773, "prompt": "Write a 2-sentence summary about the novel \"Pride and Prejudice\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44802, "prompt": "Come up with a story about a group of stranded adventurers.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44861, "prompt": "List 5 famous scientists of the Renaissance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44875, "prompt": "What are the three common attributes of a narrative poem?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44890, "prompt": "Outline a plan for exercising regularly.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44957, "prompt": "Write a poem that must have 8 lines in it.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 44976, "prompt": "Describe a way to save energy in an office.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45036, "prompt": "Write a journalistic article that summarizes the climate crisis.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45063, "prompt": "Describe the importance of developing an effective data analysis strategy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45092, "prompt": "Generate an example of a JSON object containing the same information as the given table.\n\nNumber  | Name     | Age\n--------|----------|-------\n1       | John     | 16\n2       | Sarah    | 19", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45162, "prompt": "Name the common elements of all poems.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45248, "prompt": "What does the economic term \"deflation\" mean?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45294, "prompt": "Find two recent news articles related to natural language processing", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45330, "prompt": "Generate a short story in less than 100 words, set in an urban city.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45350, "prompt": "Describe the US national flag.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45681, "prompt": "Describe the contributions of Albert Einstein to physics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45731, "prompt": "Edit this sentence to make it more concise: \"The red and yellow flowers were growing in the garden\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45740, "prompt": "List 3 advantages of using machine learning models.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45785, "prompt": "Create a headline about the recent developments in autonomous car technology.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45805, "prompt": "Give a list of adjectives to describe the color green.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45865, "prompt": "Generate speech recognition software which can be used to translate spoken languages.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 45952, "prompt": "Produce a creative headline for the following news story: New research suggests that drinking coffee may reduce the risk of stroke.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46008, "prompt": "Write down a useful tip for public speaking.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46047, "prompt": "Describe the life of a typical pre-school child in 200 words or less.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46061, "prompt": "Generate a list of 5 different job roles for a computer engineer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46089, "prompt": "Create a movie synopsis for a heist movie in 200 words.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46101, "prompt": "In this task, you need to provide an example of a situation where creativity is required.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46204, "prompt": "List two advantages of using linear regression.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46295, "prompt": "Identify a US state that begins with the letter \"S\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46310, "prompt": "What is the major difference between a metropolitan and a non-metropolitan area?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46470, "prompt": "Write instructions on how to properly clean a pet’s litter box.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46494, "prompt": "In what ways has the Internet changed communication?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46516, "prompt": "Suggest 5 unique and social distanced date ideas.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46628, "prompt": "Create an SQL statement to find the employees born after 1975.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46673, "prompt": "Imagine you're taking a road trip in Europe. Where do you want to go?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46707, "prompt": "Write a detailed description of the character Alice from Alice in Wonderland.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46716, "prompt": "Suggest five exercises I can do to improve my physical health.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46733, "prompt": "Create a list of allergens commonly found in food.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46751, "prompt": "Describe the characteristics of a valid email address.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46791, "prompt": "What is one key feature that sets humans apart from robots?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46844, "prompt": "List 5 best practices for choosing the right typeface for a document.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46899, "prompt": "Provide an analysis of the automobile industry in the United States.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 46920, "prompt": "Create a function to check if an array contains an item.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47219, "prompt": "Compare and contrast web applications and native applications.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47251, "prompt": "Create an AI chatbot", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47252, "prompt": "Find an antonym of ‘abhorrent’", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47332, "prompt": "What are 5 examples of artificial neural networks?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47398, "prompt": "Under what scenarios would you use a convolutional neural network?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47405, "prompt": "Create a short story with the setting of a busy airport.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47420, "prompt": "List 3 aspects of US History that have been historically overlooked.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47487, "prompt": "What is the difference between a Turing Machine and a Universal Turing Machine?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47568, "prompt": "Design a strategy to study for an upcoming exam.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47629, "prompt": "Identify 3 benefits of eating seafood", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47661, "prompt": "Please generate a quip about the technology industry", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47698, "prompt": "Create a list of five ways for the elderly population to stay connected during quarantine", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47710, "prompt": "Suggest an interesting book to read.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47801, "prompt": "Answer this question: \nWhat are the top five countries in the world in terms of population?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47864, "prompt": "Explain what a neuromarketing strategy is.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47913, "prompt": "Identify three environmental concerns resulting from global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47928, "prompt": "Name one dish that has noodles as its main ingredient", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47932, "prompt": "Generate a hypothesis about why reptiles don't need to drink water.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47958, "prompt": "Describe the impact of Alexander Graham Bell's invention", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 47996, "prompt": "Describe an example of a popular web series", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48035, "prompt": "Provide a list of five action points that can help prevent climate change.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48109, "prompt": "List three steps to train a GPT-3 model.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48155, "prompt": "Provide three methods that can be used to reduce global warming.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48172, "prompt": "Generate the name for a mobile application that allows users to order food from their local restaurants.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48391, "prompt": "Edit the sentence “She visits to the beach everyday”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48409, "prompt": "Explain why the price of the stock XYZ increased yesterday.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48449, "prompt": "Identify 3 advantages of using machine learning in a business context.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48514, "prompt": "Describe what Tesla Autopilot is.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48542, "prompt": "Describe the sounds at a zoo", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48605, "prompt": "Name the top three most active volcanoes in the world.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48727, "prompt": "Translate the phrase, \"le roi est mort\" into English.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48821, "prompt": "Find a title for a book discussing environment protection.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48868, "prompt": "Suggest some online marketing strategies", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48884, "prompt": "Describe how Plato's theory of forms explains the concept of justice.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 48996, "prompt": "Describe the lifestyle of a typical farmer in the United States.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49076, "prompt": "How could one balance education and family obligations?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49077, "prompt": "Describe the worst experience you have had at a restaurant.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49181, "prompt": "Retrieve the following data from the World Bank database\nUnemployment rate in India from 2005 to 2010", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49245, "prompt": "Describe the importance of a healthy lifestyle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49271, "prompt": "Convert the following decimal into a percentage: 0.43", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49288, "prompt": "Suggest a programming language to start learning.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49347, "prompt": "Construct a simple greeting", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49363, "prompt": "What are the five freedoms protected by the First Amendment?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49384, "prompt": "Generate a tweet about a book you read lately.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49406, "prompt": "Come up with a list of 10 book titles that could form a series", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49428, "prompt": "Come up with an alternate rhyming phrase for the following:\n\nTime will fly", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49488, "prompt": "Which occupations are related to financial analysis?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49537, "prompt": "Explain the differences between intrinsic and extrinsic motivation in one sentence.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49539, "prompt": "Find a public quote from Bill Gates.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49577, "prompt": "With what are you currently most concerned?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49604, "prompt": "Compare and contrast cross-validation and out-of-sample testing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49700, "prompt": "Describe a method for evaluating a GPT model's performance.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49742, "prompt": "Generate a comparison between a car and a bike.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49753, "prompt": "Provide the current exchange rate between British Pounds and Euro.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49819, "prompt": "Identify and explain the 6 main layers of the atmosphere.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49820, "prompt": "Give examples of five healthy snacks you could have during a workday.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49861, "prompt": "Write a tweet from a user who is ecstatic about graduating from college.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49888, "prompt": "Analyze the way the American media portrays politics.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 49898, "prompt": "Invent a story about an elf that lives in the woods", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50029, "prompt": "What precautions should people take to use public transportation safely during a pandemic?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50031, "prompt": "Explain the concept of 'peak experience'", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50033, "prompt": "Describe the different pieces of hardware on a computer.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50141, "prompt": "Describe a time you made a mistake but learned something valuable.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50145, "prompt": "List five contributions of Ancient Greece to modern-day life.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50168, "prompt": "Generate a creative writing prompt relating to the topic “mountain”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50173, "prompt": "Find a synonym of “protective”", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50210, "prompt": "Estimate how many gallons of water the average person uses in one day.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50211, "prompt": "How can I make an affordable monthly budget?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50214, "prompt": "What is the current air temperature on Mt. Kilimanjaro?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50238, "prompt": "Generate a short rhyme about joy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50253, "prompt": "Generate a simile comparing the song \"Happy\" by Pharrell Williams to an emotion.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50374, "prompt": "Generate a list of reasons why someone might procrastinate.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50375, "prompt": "Compare and contrast \"Romantic Poetry\" and \"Victorian Poetry\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50401, "prompt": "List three laptop accessories that a college student might need.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50448, "prompt": "Identify the type of figurative language used in this sentence: \"I was so hungry I could eat a horse.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50559, "prompt": "Please produce an antonym of the word \"easy\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50574, "prompt": "Generate a list of four positive ways to spend time when feeling bored.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50575, "prompt": "Suggest five fun activities to do with friends.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50630, "prompt": "Make a story about a day on a farm.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50647, "prompt": "Design a PowerPoint presentation about the benefits of a Mediterranean diet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50665, "prompt": "Make a list of 10 ways to make a difference in the world.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50796, "prompt": "What is the syntax for creating an array in JavaScript?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50819, "prompt": "Compare and contrast the characteristics of the desert and the jungle.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50834, "prompt": "Create a list of the five key components for building a successful online marketing strategy.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50861, "prompt": "Name a type of software that can be used for text editing.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50902, "prompt": "List 3 ways businesses can leverage AI to improve customer experience.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 50909, "prompt": "Generate three questions starting with \"What if\" to get a conversation started.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51125, "prompt": "Compose a short story about a girl who discovers a mysterious artifact.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51146, "prompt": "What are the differences between the terms \"agent\" and \"organization\"?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51190, "prompt": "Create an algorithm to decide which movies a user should watch based on their ratings of other movies.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51197, "prompt": "Write a haiku with the following phrase: \"frog in the pond\".", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51200, "prompt": "Suggest a creative name for a food delivery service.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51215, "prompt": "Paraphrase this phrase: \"I don't have time.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51273, "prompt": "What area code is associated with the Boston metropolitan area?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51332, "prompt": "Explain the concept of Interplanetary Transfer Trajectories.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51459, "prompt": "Give a brief overview of the history of the internet.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51538, "prompt": "Explain the distinction between \"observable\" and \"inferable\" behavior.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51578, "prompt": "Make a list of four techniques that can be used in order to improve search engine rankings.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51663, "prompt": "Create a pun related to fire.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51771, "prompt": "Reword the following sentence so that it has the same meaning: \"He was the only one to do it.\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51846, "prompt": "Formulate a question about the concept of free will.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51895, "prompt": "How do you lower your golf score?", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51944, "prompt": "Create a tweet about the latest trend in the tech industry.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51972, "prompt": "Generate a new sentence to compare the levels of corruption in North America and the Middle East.", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}
+{"id": 51982, "prompt": "Edit the sentence \"The alarm clock was ringing loudly at seven o' clock\"", "source": "tatsu-lab/alpaca@dce01c9b08f87459cf36a430d809084718273017"}

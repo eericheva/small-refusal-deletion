@@ -1,0 +1,7 @@
+torch>=2.7
+transformers==5.12.1
+accelerate
+tokenizers
+safetensors
+numpy
+matplotlib

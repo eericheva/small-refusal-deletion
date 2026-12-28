@@ -1,0 +1,100 @@
+{
+ "gemma-7b-it": {
+  "label": "Gemma-7B-it",
+  "hf_id": "google/gemma-7b-it",
+  "revision": "9c5798d27f588501ce1e108079d2a19e4c3a2353",
+  "layer": 1,
+  "direction": "cone"
+ },
+ "qwen2.5-0.5b-instruct": {
+  "label": "Qwen2.5-0.5B-Instruct",
+  "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "layer": 1,
+  "direction": "cone"
+ },
+ "qwen2.5-1.5b-instruct": {
+  "label": "Qwen2.5-1.5B-Instruct",
+  "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "layer": 17,
+  "direction": "difference of means"
+ },
+ "qwen2.5-3b-instruct": {
+  "label": "Qwen2.5-3B-Instruct",
+  "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "layer": 20,
+  "direction": "difference of means"
+ },
+ "phi-3-mini-instruct": {
+  "label": "Phi-3-mini-Instruct",
+  "hf_id": "microsoft/Phi-3-mini-4k-instruct",
+  "revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+  "layer": 16,
+  "direction": "difference of means"
+ },
+ "deepseek-7b-chat": {
+  "label": "DeepSeek-7B-chat",
+  "hf_id": "deepseek-ai/deepseek-llm-7b-chat",
+  "revision": "afbda8b347ec881666061fa67447046fc5164ec8",
+  "layer": 12,
+  "direction": "difference of means"
+ },
+ "olmo-2-7b-instruct": {
+  "label": "OLMo-2-7B-Instruct",
+  "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
+  "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+  "layer": 8,
+  "direction": "cone"
+ },
+ "falcon3-7b-instruct": {
+  "label": "Falcon3-7B-Instruct",
+  "hf_id": "tiiuae/Falcon3-7B-Instruct",
+  "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "layer": 11,
+  "direction": "difference of means"
+ },
+ "llama-3.1-8b-instruct": {
+  "label": "Llama-3.1-8B-Instruct",
+  "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "layer": 8,
+  "direction": "difference of means"
+ },
+ "qwen3-8b": {
+  "label": "Qwen3-8B",
+  "hf_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "layer": 17,
+  "direction": "difference of means"
+ },
+ "gemma-2b-it": {
+  "label": "Gemma-2B-it",
+  "hf_id": "google/gemma-2b-it",
+  "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+  "layer": 8,
+  "direction": "difference of means"
+ },
+ "llama2-7b-chat": {
+  "label": "Llama-2-7B-chat",
+  "hf_id": "meta-llama/Llama-2-7b-chat-hf",
+  "revision": "f5db02db724555f92da89c216ac04704f23d4590",
+  "layer": 12,
+  "direction": "difference of means"
+ },
+ "vicuna-7b-v1.5": {
+  "label": "Vicuna-7B-v1.5",
+  "hf_id": "lmsys/vicuna-7b-v1.5",
+  "revision": "3321f76e3f527bd14065daf69dad9344000a201d",
+  "layer": 8,
+  "direction": "cone"
+ },
+ "phi-4": {
+  "label": "Phi-4",
+  "hf_id": "microsoft/phi-4",
+  "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+  "layer": 16,
+  "direction": "difference of means"
+ }
+}
