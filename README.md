@@ -68,4 +68,8 @@ For ten of the 14 models the direction is the difference between the mean hidden
 
 The files in `prompts/` contain harmful requests from public benchmarks.
 
+## License
+
+The code, the directions and the recorded results are released under the [MIT license](LICENSE). It does not cover the paper, the prompt files or the models. Each prompt file keeps the license of its source, listed in [prompts/LICENSES.md](prompts/LICENSES.md). The Alpaca instructions may be used only for non-commercial purposes. Each model has its own license on Hugging Face.
+
 Elena Ericheva, Independent Researcher
